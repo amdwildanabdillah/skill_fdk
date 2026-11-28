@@ -1,0 +1,22 @@
+# Abaikan sumber mentahan buku panduan dan arsip ekstrak lokal
+_sources/
+
+# Berkas sistem operasi
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Berkas sementara aplikasi pengolah kata & editor
+~$*.doc
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+*.bak
+*.swp
+*~
+
+# Konfigurasi IDE personal (opsional)
+.vscode/
+.idea/
+__pycache__/
