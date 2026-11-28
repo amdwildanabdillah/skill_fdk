@@ -1,6 +1,6 @@
 # FDK UINSA Skripsi Skills (`fdk-uinsa-skripsi-skills`)
 
-Koleksi **6 modul *AI Agent Skills* terstandar** beserta **5 template siap pakai Microsoft Word / LibreOffice Writer (`.docx`)** untuk membantu mahasiswa **Fakultas Dakwah dan Komunikasi (FDK) UIN Sunan Ampel Surabaya** menyusun Matriks Penelitian, Proposal Seminar Proposal (Sempro), Skripsi penuh, Audit Tata Tulis & Sitasi Turabian, Konversi Artikel Jurnal, hingga Simulasi Sidang Munaqosyah.
+Koleksi **6 modul *AI Agent Skills* terstandar** beserta **6 template siap pakai Microsoft Word / LibreOffice Writer (`.docx`)** untuk membantu mahasiswa **Fakultas Dakwah dan Komunikasi (FDK) UIN Sunan Ampel Surabaya** menyusun Matriks Penelitian, Proposal Seminar Proposal (Sempro), Skripsi penuh, Audit Tata Tulis & Sitasi Turabian, Konversi Artikel Jurnal, hingga Simulasi Sidang Munaqosyah.
 
 Seluruh aturan dan template di repositori ini disusun mengacu pada **Panduan Penulisan Skripsi FDK UINSA Tahun 2024** (*SK Dekan Fakultas Dakwah dan Komunikasi UIN Sunan Ampel Surabaya Nomor 110 Tahun 2024, berlaku mulai 12 Februari 2024*), mencakup **5 Program Studi** (**BKI, PMI, MD, KPI, dan Ilmu Komunikasi**) serta **6 Jalur Penelitian Resmi FDK**.
 
@@ -37,9 +37,10 @@ Bagi mahasiswa dari kelima Prodi FDK (**BKI, PMI, MD, KPI, dan Ilmu Komunikasi**
 | :-: | :--- | :--- | :--- |
 | 1 | [`Template-Matriks-Penelitian-FDK.docx`](./templates/Template-Matriks-Penelitian-FDK.docx) | **A4**, TNR **12 pt**, **1 spasi**, margin Atas 4, Kanan 4, Kiri 3, Bawah 3 cm, **pas maks. 3 halaman**, kop berlogo UINSA, pilihan 5 Prodi, tabel **10 unsur wajib matriks**, & kolom verifikasi Kaprodi/Pembimbing. | Tahap awal pengajuan judul seluruh mahasiswa 5 Prodi (syarat lulus ≥ 120 SKS). |
 | 2 | [`Template-Proposal-Sempro-FDK.docx`](./templates/Template-Proposal-Sempro-FDK.docx) | **A4**, TNR **12 pt**, **1,5 spasi**, margin Kiri 4, Atas 4, Kanan 3, Bawah 3 cm, sampul berlogo UINSA, lembar persetujuan pembimbing, `Heading 1–8` (12 pt hitam), `TOC` otomatis, & *footnote* asli Turabian 8th. | Tahap Seminar Proposal untuk **seluruh 6 jalur penelitian** lintas 5 Prodi. |
-| 3 | [`Template-Skripsi-5-Jalur-FDK.docx`](./templates/Template-Skripsi-5-Jalur-FDK.docx) | **A5 (14,8 × 21,0 cm)**, margin **rata 2 cm**, TNR **11 pt**, spasi **`Exactly 14 pt`**, sampul luar/dalam, halaman awal Romawi kecil (`i, ii, iii`) bawah tengah, **BAB I–BAB V** berangka Arab di kanan atas & awal bab di bawah tengah, `Heading 1–8` + `TOC` otomatis, *footnote* Turabian 8th tanpa *Ibid.*, & Daftar Riwayat Hidup. | Skripsi jalur **Kualitatif Lapangan, Kuantitatif, Pustaka, Karya Kreatif, & Penelitian Teks** (`15.000–30.000 kata`). |
-| 4 | [`Template-Skripsi-Penelitian-Aksi-FDK.docx`](./templates/Template-Skripsi-Penelitian-Aksi-FDK.docx) | Spesifikasi kertas **A5 (14,8 × 21,0 cm)**, margin rata **2 cm**, TNR **11 pt**, spasi **`Exactly 14 pt`**, penomoran halaman, `Heading 1–8`, `TOC`, & *footnote* identik, disusun khusus dalam **9 Bab (BAB I–BAB IX)**. | Skripsi jalur **Penelitian Aksi (*Action Research*: PAR & ABCD)** — utama bagi **Prodi PMI** maupun riset pendampingan Prodi lain (`18.000–30.000 kata`). |
-| 5 | [`Template-Artikel-Jurnal-FDK.docx`](./templates/Template-Artikel-Jurnal-FDK.docx) | **A4**, tata letak jurnal ilmiah siap publikasi berbasis **IMRaD + *Twin Towers***, kop jurnal Prodi FDK, kotak Abstrak Indonesia & Inggris (4 unsur Glosarium), tabel akademik 3 garis, & *footnote* asli. | Luaran wajib syarat pendaftaran ujian munaqosyah seluruh 5 Prodi (`4.000–7.000 kata`). |
+| 3 | [`Template-Skripsi-4-Jalur-FDK.docx`](./templates/Template-Skripsi-4-Jalur-FDK.docx) | **A5 (14,8 × 21,0 cm)**, margin **rata 2 cm**, TNR **11 pt**, spasi **`Exactly 14 pt`**, sampul luar/dalam, halaman awal Romawi kecil (`i, ii, iii`) bawah tengah, **BAB I–BAB V** (Bab IV 3 subbab: Gambaran Umum, Penyajian Data, Analisis Data *Twin Towers*) berangka Arab di kanan atas & awal bab di bawah tengah, `Heading 1–8` + `TOC` otomatis, *footnote* Turabian 8th tanpa *Ibid.*, & Daftar Riwayat Hidup. | Skripsi 4 jalur: **Kualitatif Lapangan (Tabel 4.1), Kuantitatif (Tabel 4.2), Pustaka (Tabel 4.3), & Penelitian Teks (Tabel 4.5)** (`15.000–30.000 kata`). |
+| 4 | [`Template-Skripsi-Karya-Kreatif-FDK.docx`](./templates/Template-Skripsi-Karya-Kreatif-FDK.docx) | Spesifikasi kertas **A5 (14,8 × 21,0 cm)**, margin rata **2 cm**, TNR **11 pt**, spasi **`Exactly 14 pt`**, `Heading 1–8`, `TOC`, & *footnote* identik, disusun khusus **Tabel 4.4**: Bab II.C *Orisinalitas dan Pemosisian Karya*, Bab III *Metode Perancangan & RAB*, **Bab IV 2 subbab** (*A. Deskripsi Produk Karya Kreatif [1–4]* & *B. Pembahasan Karya Kreatif [1–2]*), serta Bab V (*Simpulan -> Keterbatasan Karya Kreatif -> Rekomendasi*). | Skripsi jalur **Penelitian Karya Kreatif (Tabel 4.4)** untuk seluruh 5 Prodi (`15.000–30.000 kata`). |
+| 5 | [`Template-Skripsi-Penelitian-Aksi-FDK.docx`](./templates/Template-Skripsi-Penelitian-Aksi-FDK.docx) | Spesifikasi kertas **A5 (14,8 × 21,0 cm)**, margin rata **2 cm**, TNR **11 pt**, spasi **`Exactly 14 pt`**, penomoran halaman, `Heading 1–8`, `TOC`, & *footnote* identik, disusun khusus dalam **9 Bab (BAB I–BAB IX)**. | Skripsi jalur **Penelitian Aksi (*Action Research*: PAR & ABCD — Tabel 4.6)** — utama bagi **Prodi PMI** maupun riset pendampingan Prodi lain (`18.000–30.000 kata`). |
+| 6 | [`Template-Artikel-Jurnal-FDK.docx`](./templates/Template-Artikel-Jurnal-FDK.docx) | **A4**, tata letak jurnal ilmiah siap publikasi berbasis **IMRaD + *Twin Towers***, kop jurnal Prodi FDK, kotak Abstrak Indonesia & Inggris (4 unsur Glosarium), tabel akademik 3 garis, & *footnote* asli. | Luaran wajib syarat pendaftaran ujian munaqosyah seluruh 5 Prodi (`4.000–7.000 kata`). |
 
 ### Aset Resmi (`assets/`)
 - [`assets/logo-uinsa.png`](./assets/logo-uinsa.png) — Berkas logo resmi Universitas Islam Negeri Sunan Ampel Surabaya beresolusi bersih yang digunakan pada kop matriks, sampul proposal, sampul skripsi A5, dan kop artikel jurnal.
@@ -113,7 +114,7 @@ Cocok bagi mahasiswa yang sehari-hari mengakses AI lewat browser atau HP.
 ```mermaid
 flowchart TD
     A["1. Cari Topik & Isi Template-Matriks-Penelitian-FDK.docx<br/>Baca: docs/roadmap-prodi-fdk.md + Skill: fdk-sistematika-writer"] --> B["2. Tulis Proposal di Template-Proposal-Sempro-FDK.docx<br/>Skill: fdk-sistematika-writer + fdk-sitasi-referensi"]
-    B --> C["3. Tulis Bab Skripsi di Template-Skripsi-5-Jalur / Penelitian-Aksi (.docx)<br/>Skill: fdk-sistematika-writer / fdk-karya-kreatif-studio"]
+    B --> C["3. Tulis Bab Skripsi di Template-Skripsi-4-Jalur / Karya-Kreatif / Penelitian-Aksi (.docx)<br/>Skill: fdk-sistematika-writer / fdk-karya-kreatif-studio"]
     C --> D["4. Audit Layout A5, EYD V, Transliterasi, & Footnote Turabian<br/>Skill: fdk-tata-tulis-auditor + fdk-sitasi-referensi"]
     D --> E["5. Konversi ke Template-Artikel-Jurnal-FDK.docx (4.000-7.000 Kata)<br/>Skill: fdk-jurnal-converter"]
     E --> F["6. Latihan Sidang 4 Penguji & Presentasi 10 Menit<br/>Skill: fdk-munaqosyah-simulator"]
@@ -148,7 +149,8 @@ fdk-uinsa-skripsi-skills/
 ├── templates/
 │   ├── Template-Matriks-Penelitian-FDK.docx         # Template A4 Matriks 10 Unsur (maks. 3 halaman)
 │   ├── Template-Proposal-Sempro-FDK.docx            # Template A4 Proposal Sempro 6 Jalur Riset
-│   ├── Template-Skripsi-5-Jalur-FDK.docx            # Template A5 Skripsi Bab I–V (5 Jalur Penelitian)
+│   ├── Template-Skripsi-4-Jalur-FDK.docx            # Template A5 Skripsi Bab I–V (4 Jalur: Bab IV 3 subbab)
+│   ├── Template-Skripsi-Karya-Kreatif-FDK.docx      # Template A5 Skripsi Karya Kreatif (Tabel 4.4: Bab IV 2 subbab)
 │   ├── Template-Skripsi-Penelitian-Aksi-FDK.docx    # Template A5 Skripsi Bab I–IX (Jalur Penelitian Aksi)
 │   └── Template-Artikel-Jurnal-FDK.docx             # Template Artikel Jurnal IMRaD (4.000–7.000 kata)
 ├── docs/
