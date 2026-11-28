@@ -1,8 +1,8 @@
 # FDK UINSA Skripsi Skills (`fdk-uinsa-skripsi-skills`)
 
-Koleksi **6 modul *AI Agent Skills* terstandar** untuk membantu mahasiswa **Fakultas Dakwah dan Komunikasi (FDK) UIN Sunan Ampel Surabaya** menyusun Matriks Penelitian, Proposal Seminar Proposal (Sempro), Skripsi penuh, Audit Tata Tulis & Sitasi Turabian, Konversi Artikel Jurnal, hingga Simulasi Sidang Munaqosyah.
+Koleksi **6 modul *AI Agent Skills* terstandar** beserta **5 template siap pakai Microsoft Word / LibreOffice Writer (`.docx`)** untuk membantu mahasiswa **Fakultas Dakwah dan Komunikasi (FDK) UIN Sunan Ampel Surabaya** menyusun Matriks Penelitian, Proposal Seminar Proposal (Sempro), Skripsi penuh, Audit Tata Tulis & Sitasi Turabian, Konversi Artikel Jurnal, hingga Simulasi Sidang Munaqosyah.
 
-Seluruh aturan di repositori ini disusun mengacu pada **Panduan Penulisan Skripsi FDK UINSA Tahun 2024** (*SK Dekan Fakultas Dakwah dan Komunikasi UIN Sunan Ampel Surabaya Nomor 110 Tahun 2024, berlaku mulai 12 Februari 2024*), mencakup **5 Program Studi** (**BKI, PMI, MD, KPI, dan Ilmu Komunikasi**) serta **6 Jalur Penelitian Resmi FDK**.
+Seluruh aturan dan template di repositori ini disusun mengacu pada **Panduan Penulisan Skripsi FDK UINSA Tahun 2024** (*SK Dekan Fakultas Dakwah dan Komunikasi UIN Sunan Ampel Surabaya Nomor 110 Tahun 2024, berlaku mulai 12 Februari 2024*), mencakup **5 Program Studi** (**BKI, PMI, MD, KPI, dan Ilmu Komunikasi**) serta **6 Jalur Penelitian Resmi FDK**.
 
 ---
 
@@ -26,6 +26,31 @@ Seluruh aturan di repositori ini disusun mengacu pada **Panduan Penulisan Skrips
 - Lihat panduan cepat di folder `docs/`:
   - [**Cheat Sheet Teknis FDK 2024**](./docs/cheat-sheet-teknis-fdk.md) — Contekan 1 halaman untuk aturan kertas, margin, kuota kata, heading, Turabian, transliterasi, dan EYD V.
   - [**Roadmap & Tema 5 Prodi FDK**](./docs/roadmap-prodi-fdk.md) — Panduan memilih topik dan pendekatan yang pasti selaras dengan peta jalan Prodi BKI, PMI, MD, KPI, dan Ilmu Komunikasi.
+
+---
+
+## Template Resmi Siap Pakai (`.docx`) & Aset Logo (`assets/`)
+
+Bagi mahasiswa dari kelima Prodi FDK (**BKI, PMI, MD, KPI, dan Ilmu Komunikasi**) yang ingin langsung mengetik di **Microsoft Word** atau **LibreOffice Writer** tanpa mengatur kertas, margin, *styles*, dan penomoran halaman dari nol, unduh berkas di folder [`templates/`](./templates/):
+
+| No | Berkas Template (`.docx`) | Spesifikasi Teknis & Fitur Otomatis | Peruntukan Jalur & Prodi |
+| :-: | :--- | :--- | :--- |
+| 1 | [`Template-Matriks-Penelitian-FDK.docx`](./templates/Template-Matriks-Penelitian-FDK.docx) | **A4**, TNR **12 pt**, **1 spasi**, margin Atas 4, Kanan 4, Kiri 3, Bawah 3 cm, **pas maks. 3 halaman**, kop berlogo UINSA, pilihan 5 Prodi, tabel **10 unsur wajib matriks**, & kolom verifikasi Kaprodi/Pembimbing. | Tahap awal pengajuan judul seluruh mahasiswa 5 Prodi (syarat lulus ≥ 120 SKS). |
+| 2 | [`Template-Proposal-Sempro-FDK.docx`](./templates/Template-Proposal-Sempro-FDK.docx) | **A4**, TNR **12 pt**, **1,5 spasi**, margin Kiri 4, Atas 4, Kanan 3, Bawah 3 cm, sampul berlogo UINSA, lembar persetujuan pembimbing, `Heading 1–8` (12 pt hitam), `TOC` otomatis, & *footnote* asli Turabian 8th. | Tahap Seminar Proposal untuk **seluruh 6 jalur penelitian** lintas 5 Prodi. |
+| 3 | [`Template-Skripsi-5-Jalur-FDK.docx`](./templates/Template-Skripsi-5-Jalur-FDK.docx) | **A5 (14,8 × 21,0 cm)**, margin **rata 2 cm**, TNR **11 pt**, spasi **`Exactly 14 pt`**, sampul luar/dalam, halaman awal Romawi kecil (`i, ii, iii`) bawah tengah, **BAB I–BAB V** berangka Arab di kanan atas & awal bab di bawah tengah, `Heading 1–8` + `TOC` otomatis, *footnote* Turabian 8th tanpa *Ibid.*, & Daftar Riwayat Hidup. | Skripsi jalur **Kualitatif Lapangan, Kuantitatif, Pustaka, Karya Kreatif, & Penelitian Teks** (`15.000–30.000 kata`). |
+| 4 | [`Template-Skripsi-Penelitian-Aksi-FDK.docx`](./templates/Template-Skripsi-Penelitian-Aksi-FDK.docx) | Spesifikasi kertas **A5 (14,8 × 21,0 cm)**, margin rata **2 cm**, TNR **11 pt**, spasi **`Exactly 14 pt`**, penomoran halaman, `Heading 1–8`, `TOC`, & *footnote* identik, disusun khusus dalam **9 Bab (BAB I–BAB IX)**. | Skripsi jalur **Penelitian Aksi (*Action Research*: PAR & ABCD)** — utama bagi **Prodi PMI** maupun riset pendampingan Prodi lain (`18.000–30.000 kata`). |
+| 5 | [`Template-Artikel-Jurnal-FDK.docx`](./templates/Template-Artikel-Jurnal-FDK.docx) | **A4**, tata letak jurnal ilmiah siap publikasi berbasis **IMRaD + *Twin Towers***, kop jurnal Prodi FDK, kotak Abstrak Indonesia & Inggris (4 unsur Glosarium), tabel akademik 3 garis, & *footnote* asli. | Luaran wajib syarat pendaftaran ujian munaqosyah seluruh 5 Prodi (`4.000–7.000 kata`). |
+
+### Aset Resmi (`assets/`)
+- [`assets/logo-uinsa.png`](./assets/logo-uinsa.png) — Berkas logo resmi Universitas Islam Negeri Sunan Ampel Surabaya beresolusi bersih yang digunakan pada kop matriks, sampul proposal, sampul skripsi A5, dan kop artikel jurnal.
+
+### Panduan Praktis Memakai Template `.docx` di Word / LibreOffice
+1. **Navigasi Bab & Subbab 8 Tingkat (`Heading 1` – `Heading 8`):** Aktifkan panel **View -> Navigation Pane** di Microsoft Word (atau `F5` *Navigator* di LibreOffice Writer). Gunakan *Styles* **`Heading 1`** (`BAB I`) hingga **`Heading 8`** (`(a)`) yang sudah dikunci ke *Times New Roman* hitam `#000000` agar struktur bab/subbab rapi dan otomatis masuk ke Daftar Isi.
+2. **Memperbarui Daftar Isi Otomatis (`TOC`):** Setelah selesai mengetik atau menambah subbab baru, klik kanan pada area **DAFTAR ISI** -> pilih **Update Field** -> **Update entire table** (atau tekan `Ctrl+A` lalu `F9`; di LibreOffice klik kanan -> **Update Index**).
+3. **Menjaga Penomoran Halaman Awal Bab vs Halaman Lanjutan:** Setiap awal bab (`BAB I`, `BAB II`, dst.) dipisahkan dengan **Section Break (Next Page)** dan opsi *Different First Page*. **Jangan menghapus *Section Break* antarbab** agar nomor halaman pertama tiap bab tetap berada di **bawah tengah** dan halaman berikutnya otomatis berada di **kanan atas**.
+4. **Menyisipkan Catatan Kaki (Turabian 8th Edition, *No Ibid*):** Gunakan plugin **Mendeley Cite / Zotero** dengan gaya *Turabian 8th edition (full note, no ibid)* atau menu **References -> Insert Footnote** (`Alt+Ctrl+F`). Untuk rujukan berulang, selalu gunakan *shortened note* (dilarang menulis *Ibid.*).
+5. **Menyisipkan Gambar / Grafik di Skripsi A5:** Paragraf teks utama skripsi A5 dikunci pada `Line spacing: Exactly 14 pt` agar campuran teks Latin dan Arab (`Traditional Arabic`) tetap rapi. Saat kamu menaruh **gambar/bagan/logo** pada paragraf baru, ubah *Line spacing* khusus paragraf gambar tersebut menjadi **`Single` (1 spasi)** agar gambar tampil utuh dan tidak terpotong.
+6. **Sebelum Cetak Final:** Hapus seluruh kotak panduan abu-abu `[Panduan / Target Kuota ...]` di dalam template, pastikan tidak ada tanda titik setelah kata `NIM` dan `NIP`, lalu cetak dengan sampul warna **coklat muda** penciri FDK UINSA.
 
 ---
 
@@ -87,10 +112,10 @@ Cocok bagi mahasiswa yang sehari-hari mengakses AI lewat browser atau HP.
 
 ```mermaid
 flowchart TD
-    A["1. Cari Topik & Susun Matriks (3 Hlm A4)<br/>Baca: docs/roadmap-prodi-fdk.md + Skill: fdk-sistematika-writer"] --> B["2. Tulis Proposal Sempro & Instrumen<br/>Skill: fdk-sistematika-writer + fdk-sitasi-referensi"]
-    B --> C["3. Tulis & Perluas Bab Skripsi (15k-30k / 18k-30k Kata)<br/>Skill: fdk-sistematika-writer / fdk-karya-kreatif-studio"]
+    A["1. Cari Topik & Isi Template-Matriks-Penelitian-FDK.docx<br/>Baca: docs/roadmap-prodi-fdk.md + Skill: fdk-sistematika-writer"] --> B["2. Tulis Proposal di Template-Proposal-Sempro-FDK.docx<br/>Skill: fdk-sistematika-writer + fdk-sitasi-referensi"]
+    B --> C["3. Tulis Bab Skripsi di Template-Skripsi-5-Jalur / Penelitian-Aksi (.docx)<br/>Skill: fdk-sistematika-writer / fdk-karya-kreatif-studio"]
     C --> D["4. Audit Layout A5, EYD V, Transliterasi, & Footnote Turabian<br/>Skill: fdk-tata-tulis-auditor + fdk-sitasi-referensi"]
-    D --> E["5. Konversi ke Artikel Jurnal Wajib (4.000-7.000 Kata)<br/>Skill: fdk-jurnal-converter"]
+    D --> E["5. Konversi ke Template-Artikel-Jurnal-FDK.docx (4.000-7.000 Kata)<br/>Skill: fdk-jurnal-converter"]
     E --> F["6. Latihan Sidang 4 Penguji & Presentasi 10 Menit<br/>Skill: fdk-munaqosyah-simulator"]
 ```
 
@@ -115,9 +140,17 @@ flowchart TD
 
 ```text
 fdk-uinsa-skripsi-skills/
-├── README.md                                        # Panduan utama mahasiswa (Agentic & Web AI)
+├── README.md                                        # Panduan utama mahasiswa (Template .docx, Agentic, & Web AI)
 ├── CONTRIBUTING.md                                  # Panduan kontribusi sivitas akademika FDK
 ├── .gitignore                                       # Pengabaian berkas lokal & _sources/
+├── assets/
+│   └── logo-uinsa.png                               # Logo resmi UIN Sunan Ampel Surabaya
+├── templates/
+│   ├── Template-Matriks-Penelitian-FDK.docx         # Template A4 Matriks 10 Unsur (maks. 3 halaman)
+│   ├── Template-Proposal-Sempro-FDK.docx            # Template A4 Proposal Sempro 6 Jalur Riset
+│   ├── Template-Skripsi-5-Jalur-FDK.docx            # Template A5 Skripsi Bab I–V (5 Jalur Penelitian)
+│   ├── Template-Skripsi-Penelitian-Aksi-FDK.docx    # Template A5 Skripsi Bab I–IX (Jalur Penelitian Aksi)
+│   └── Template-Artikel-Jurnal-FDK.docx             # Template Artikel Jurnal IMRaD (4.000–7.000 kata)
 ├── docs/
 │   ├── cheat-sheet-teknis-fdk.md                    # Ringkasan teknis 1 halaman Panduan FDK 2024
 │   └── roadmap-prodi-fdk.md                         # Roadmap, tema, & pendekatan 5 Prodi FDK
