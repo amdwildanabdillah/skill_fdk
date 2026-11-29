@@ -1,6 +1,6 @@
 # Panduan Kontribusi (`CONTRIBUTING.md`)
 
-Terima kasih atas minat Anda untuk berkontribusi pada **`fdk-uinsa-skripsi-skills`**! Repositori terbuka ini dibangun secara kolaboratif untuk membantu mahasiswa dan sivitas akademika **Fakultas Dakwah dan Komunikasi (FDK) UIN Sunan Ampel Surabaya** menjaga kualitas metodologis, substansi integrasi keilmuan (*Twin Towers*), dan ketertiban tata tulis skripsi lintas 5 Program Studi (**BKI, PMI, MD, KPI, dan Ilmu Komunikasi**).
+Terima kasih atas minat Anda untuk berkontribusi pada **`skill_fdk`**! Repositori terbuka ini dibangun secara kolaboratif untuk membantu mahasiswa dan sivitas akademika **Fakultas Dakwah dan Komunikasi (FDK) UIN Sunan Ampel Surabaya** menjaga kualitas metodologis, substansi integrasi keilmuan (*Twin Towers*), dan ketertiban tata tulis skripsi lintas 5 Program Studi (**BKI, PMI, MD, KPI, dan Ilmu Komunikasi**).
 
 ---
 

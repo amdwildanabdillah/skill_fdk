@@ -1,4 +1,4 @@
-# FDK UINSA Skripsi Skills (`fdk-uinsa-skripsi-skills`)
+# FDK UINSA Skripsi Skills (`skill_fdk`)
 
 Koleksi **6 modul *AI Agent Skills* terstandar** beserta **6 template siap pakai Microsoft Word / LibreOffice Writer (`.docx`)** untuk membantu mahasiswa **Fakultas Dakwah dan Komunikasi (FDK) UIN Sunan Ampel Surabaya** menyusun Matriks Penelitian, Proposal Seminar Proposal (Sempro), Skripsi penuh, Audit Tata Tulis & Sitasi Turabian, Konversi Artikel Jurnal, hingga Simulasi Sidang Munaqosyah.
 
@@ -65,18 +65,18 @@ Cocok bagi mahasiswa yang menulis draf skripsi dalam format Markdown/Word di lap
 
 1. **Unduh (*Clone* atau *Download ZIP*) repositori ini:**
    ```bash
-   git clone https://github.com/<username>/fdk-uinsa-skripsi-skills.git
+   git clone https://github.com/amdwildanabdillah/skill_fdk.git
    ```
 2. **Pasang folder `skills/` ke ruang kerja (*workspace*) skripsimu:**
    - **Google Antigravity / Codex / Agent Standar (`.agents/skills/`):**
      ```bash
      mkdir -p /lokasi/folder-skripsiku/.agents/skills
-     cp -r fdk-uinsa-skripsi-skills/skills/* /lokasi/folder-skripsiku/.agents/skills/
+     cp -r skill_fdk/skills/* /lokasi/folder-skripsiku/.agents/skills/
      ```
    - **Claude Code (`.claude/skills/`):**
      ```bash
      mkdir -p /lokasi/folder-skripsiku/.claude/skills
-     cp -r fdk-uinsa-skripsi-skills/skills/* /lokasi/folder-skripsiku/.claude/skills/
+     cp -r skill_fdk/skills/* /lokasi/folder-skripsiku/.claude/skills/
      ```
    - **VS Code (GitHub Copilot / Cline / Roo Code) atau Cursor:**
      Buka langsung folder proyek yang memuat folder `skills/` ini di VS Code/Cursor, atau salin ke `.github/skills/` sesuai ekstensi yang dipakai.
@@ -140,7 +140,7 @@ flowchart TD
 ## Struktur Repositori
 
 ```text
-fdk-uinsa-skripsi-skills/
+skill_fdk/
 ├── README.md                                        # Panduan utama mahasiswa (Template .docx, Agentic, & Web AI)
 ├── CONTRIBUTING.md                                  # Panduan kontribusi sivitas akademika FDK
 ├── .gitignore                                       # Pengabaian berkas lokal & _sources/
