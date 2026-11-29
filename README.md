@@ -89,19 +89,19 @@ Cocok bagi mahasiswa yang menulis draf skripsi dalam format Markdown/Word di lap
 Cocok bagi mahasiswa yang sehari-hari mengakses AI lewat browser atau HP.
 
 #### A. Menggunakan Claude Projects (`claude.ai`)
-1. Buka **Claude** -> menu **Projects** -> klik **New Project** (beri nama mis. `Asisten Skripsi FDK UINSA`).
+1. Buka [Claude.ai](https://claude.ai) -> menu **Projects** -> klik **New Project** (beri nama mis. `Asisten Skripsi FDK UINSA`).
 2. Di bagian **Project Instructions**, salin-tempel (*copy-paste*) isi file `SKILL.md` dari modul yang sedang kamu butuhkan (misal `skills/fdk-sistematika-writer/SKILL.md`).
 3. Di bagian **Project Knowledge** (tombol `+` *Add Content*), unggah file-file yang ada di dalam folder `references/` skill tersebut (serta `docs/cheat-sheet-teknis-fdk.md` bila ingin sekalian mengawal tata tulis).
 4. Mulai percakapan di dalam Project tersebut dan lampirkan draf bab skripsimu!
 
 #### B. Menggunakan Google Gemini Gems (`gemini.google.com`)
-1. Buka **Google Gemini** -> klik **Gem manager** -> **New Gem**.
+1. Buka [Google Gemini](https://gemini.google.com) -> klik **Gem manager** -> **New Gem**.
 2. Beri nama Gem sesuai kebutuhan (contoh: `Auditor Skripsi FDK` atau `Penguji Munaqosyah FDK`).
 3. Salin-tempel seluruh teks dari file `SKILL.md` pilihanmu ke kotak **Instructions**.
 4. Klik tombol **Add files** di bagian **Knowledge**, lalu unggah file `.md` dari folder `references/` milik skill tersebut (dan `docs/roadmap-prodi-fdk.md` bila sedang merancang judul/matriks).
 5. Klik **Save** dan Gem siap dipakai kapan saja!
 
-#### C. Menggunakan ChatGPT (`chatgpt.com` — Projects / Custom GPTs / Chat Reguler)
+#### C. Menggunakan ChatGPT ([`chatgpt.com`](https://chatgpt.com) — Projects / Custom GPTs / Chat Reguler)
 - **Pengguna Plus/Edu (Projects atau Custom GPTs):** Buat **New Project** (atau **Create a GPT**), tempel isi `SKILL.md` ke bagian **Instructions**, dan unggah berkas di folder `references/` ke bagian **Project Files / Knowledge**.
 - **Pengguna Akun Gratis (Chat Biasa):**
   1. Buka file `SKILL.md` yang kamu perlukan di GitHub, klik tombol **Copy raw file**.
