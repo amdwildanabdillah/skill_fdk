@@ -189,4 +189,16 @@ skill_fdk/
 
 ## Etika Akademik & Integritas Ilmiah
 
+### Tentang Repositori Ini
+
+Repositori ini diinisiasi dan disusun secara mandiri oleh **Ahmad Wildan Abdillah** sebagai alat bantu bagi sesama pejuang skripsi, tesis, disertasi, maupun tugas kuliah. Proyek ini **bukan produk resmi dan tidak berafiliasi dengan** FDK UINSA. Isinya disusun dari panduan resmi kampus yang tersedia. Jika ada perbedaan, panduan resmi kampus dan arahan dosen pembimbing selalu menjadi rujukan tertinggi.
+
+AI di sini hanyalah **alat bantu**, bukan pengganti penulis. Skill-nya disusun dengan bantuan AI dan ditinjau oleh penyusun. Saat kamu memakainya, periksa kembali setiap keluaran, setiap kutipan, dan setiap data. Gagasan, penelitian, dan karya ilmiahnya tetap **tanggung jawab penuh penulis**.
+
+### Penggunaan yang Bertanggung Jawab
+
 Skripsi di FDK UINSA wajib merupakan **karya orisinal mahasiswa** dengan batas kemiripan **Turnitin maksimal 20%** dan dipertanggungjawabkan secara lisan beserta bukti referensi fisik di hadapan Tim Penguji. Gunakan keenam skill AI ini secara bertanggung jawab sebagai **asisten penataan struktur, penyunting bahasa/sitasi, mitra diskusi teori, dan pelatih simulasi sidang** — **bukan** untuk memalsukan data wawancara lapangan, mengarang angka statistik, atau membuat kutipan/DOI fiktif.
+
+---
+
+Dilisensikan di bawah [CC BY-NC 4.0](./LICENSE) © 2026 Ahmad Wildan Abdillah. Bebas dipakai, diubah, dan dibagikan untuk keperluan non-komersial dengan mencantumkan nama penyusun.
