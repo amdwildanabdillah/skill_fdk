@@ -1,6 +1,6 @@
 # FDK UINSA Skripsi Skills (`skill_fdk`)
 
-Koleksi **6 modul *AI Agent Skills* terstandar** beserta **6 template siap pakai Microsoft Word / LibreOffice Writer (`.docx`)** untuk membantu mahasiswa **Fakultas Dakwah dan Komunikasi (FDK) UIN Sunan Ampel Surabaya** menyusun Matriks Penelitian, Proposal Seminar Proposal (Sempro), Skripsi penuh, Audit Tata Tulis & Sitasi Turabian, Konversi Artikel Jurnal, hingga Simulasi Sidang Munaqosyah.
+Koleksi **6 modul *AI Agent Skills* terstandar** beserta **6 template siap pakai Microsoft Word / LibreOffice Writer (`.docx`)** untuk membantu mahasiswa **Fakultas Dakwah dan Komunikasi (FDK) UIN Sunan Ampel Surabaya** menyusun Matriks Penelitian, Proposal Seminar Proposal (Sempro), Skripsi penuh, Audit Tata Tulis & Sitasi Turabian, Konversi Artikel Jurnal, hingga Simulasi Sidang Munaqosyah. Skill dan template disusun dengan bantuan AI mengikuti panduan kampus; repositori ini **bukan produk resmi** FDK UINSA (lihat [Etika Akademik](#etika-akademik--integritas-ilmiah)).
 
 Seluruh aturan dan template di repositori ini disusun mengacu pada **Panduan Penulisan Skripsi FDK UINSA Tahun 2024** (*SK Dekan Fakultas Dakwah dan Komunikasi UIN Sunan Ampel Surabaya Nomor 110 Tahun 2024, berlaku mulai 12 Februari 2024*), mencakup **5 Program Studi** (**BKI, PMI, MD, KPI, dan Ilmu Komunikasi**) serta **6 Jalur Penelitian Resmi FDK**.
 
@@ -29,7 +29,9 @@ Seluruh aturan dan template di repositori ini disusun mengacu pada **Panduan Pen
 
 ---
 
-## Template Resmi Siap Pakai (`.docx`) & Aset Logo (`assets/`)
+## Template Siap Pakai (`.docx`) & Aset Logo (`assets/`)
+
+> **Catatan:** Template `.docx` di bawah ini disusun dengan bantuan AI mengikuti Panduan Penulisan Skripsi FDK UINSA 2024. Template ini **bukan dokumen resmi kampus**. Cek ulang ke panduan asli dan dosen pembimbing sebelum dicetak atau diserahkan.
 
 Bagi mahasiswa dari kelima Prodi FDK (**BKI, PMI, MD, KPI, dan Ilmu Komunikasi**) yang ingin langsung mengetik di **Microsoft Word** atau **LibreOffice Writer** tanpa mengatur kertas, margin, *styles*, dan penomoran halaman dari nol, unduh berkas di folder [`templates/`](./templates/):
 
@@ -42,8 +44,8 @@ Bagi mahasiswa dari kelima Prodi FDK (**BKI, PMI, MD, KPI, dan Ilmu Komunikasi**
 | 5 | [`Template-Skripsi-Penelitian-Aksi-FDK.docx`](./templates/Template-Skripsi-Penelitian-Aksi-FDK.docx) | Spesifikasi kertas **A5 (14,8 × 21,0 cm)**, margin rata **2 cm**, TNR **11 pt**, spasi **`Exactly 14 pt`**, penomoran halaman, `Heading 1–8`, `TOC`, & *footnote* identik, disusun khusus dalam **9 Bab (BAB I–BAB IX)**. | Skripsi jalur **Penelitian Aksi (*Action Research*: PAR & ABCD — Tabel 4.6)** — utama bagi **Prodi PMI** maupun riset pendampingan Prodi lain (`18.000–30.000 kata`). |
 | 6 | [`Template-Artikel-Jurnal-FDK.docx`](./templates/Template-Artikel-Jurnal-FDK.docx) | **A4**, tata letak jurnal ilmiah siap publikasi berbasis **IMRaD + *Twin Towers***, kop jurnal Prodi FDK, kotak Abstrak Indonesia & Inggris (4 unsur Glosarium), tabel akademik 3 garis, & *footnote* asli. | Luaran wajib syarat pendaftaran ujian munaqosyah seluruh 5 Prodi (`4.000–7.000 kata`). |
 
-### Aset Resmi (`assets/`)
-- [`assets/logo-uinsa.png`](./assets/logo-uinsa.png) — Berkas logo resmi Universitas Islam Negeri Sunan Ampel Surabaya beresolusi bersih yang digunakan pada kop matriks, sampul proposal, sampul skripsi A5, dan kop artikel jurnal.
+### Aset (`assets/`)
+- [`assets/logo-uinsa.png`](./assets/logo-uinsa.png) — Logo Universitas Islam Negeri Sunan Ampel Surabaya yang digunakan pada kop matriks, sampul proposal, sampul skripsi A5, dan kop artikel jurnal. Logo adalah milik UIN Sunan Ampel Surabaya, disertakan hanya untuk sampul sesuai ketentuan panduan, dan tidak menandakan keterlibatan atau persetujuan kampus.
 
 ### Panduan Praktis Memakai Template `.docx` di Word / LibreOffice
 1. **Navigasi Bab & Subbab 8 Tingkat (`Heading 1` – `Heading 8`):** Aktifkan panel **View -> Navigation Pane** di Microsoft Word (atau `F5` *Navigator* di LibreOffice Writer). Gunakan *Styles* **`Heading 1`** (`BAB I`) hingga **`Heading 8`** (`(a)`) yang sudah dikunci ke *Times New Roman* hitam `#000000` agar struktur bab/subbab rapi dan otomatis masuk ke Daftar Isi.
@@ -145,7 +147,7 @@ skill_fdk/
 ├── CONTRIBUTING.md                                  # Panduan kontribusi sivitas akademika FDK
 ├── .gitignore                                       # Pengabaian berkas lokal & _sources/
 ├── assets/
-│   └── logo-uinsa.png                               # Logo resmi UIN Sunan Ampel Surabaya
+│   └── logo-uinsa.png                               # Logo UIN Sunan Ampel Surabaya (milik kampus)
 ├── templates/
 │   ├── Template-Matriks-Penelitian-FDK.docx         # Template A4 Matriks 10 Unsur (maks. 3 halaman)
 │   ├── Template-Proposal-Sempro-FDK.docx            # Template A4 Proposal Sempro 6 Jalur Riset
@@ -191,7 +193,7 @@ skill_fdk/
 
 ### Tentang Repositori Ini
 
-Repositori ini diinisiasi dan disusun secara mandiri oleh **Ahmad Wildan Abdillah** sebagai alat bantu bagi sesama pejuang skripsi, tesis, disertasi, maupun tugas kuliah. Proyek ini **bukan produk resmi dan tidak berafiliasi dengan** FDK UINSA. Isinya disusun dari panduan resmi kampus yang tersedia. Jika ada perbedaan, panduan resmi kampus dan arahan dosen pembimbing selalu menjadi rujukan tertinggi.
+Repositori ini diinisiasi dan disusun secara mandiri oleh **Ahmad Wildan Abdillah** sebagai alat bantu bagi sesama pejuang skripsi, tesis, disertasi, maupun tugas kuliah. Proyek ini **bukan produk resmi dan tidak berafiliasi dengan** FDK UINSA. Isinya, termasuk keenam template `.docx`, disusun dengan bantuan AI mengikuti panduan resmi kampus yang tersedia, sehingga template bukan dokumen resmi kampus. Jika ada perbedaan, panduan resmi kampus dan arahan dosen pembimbing selalu menjadi rujukan tertinggi.
 
 AI di sini hanyalah **alat bantu**, bukan pengganti penulis. Skill-nya disusun dengan bantuan AI dan ditinjau oleh penyusun. Saat kamu memakainya, periksa kembali setiap keluaran, setiap kutipan, dan setiap data. Gagasan, penelitian, dan karya ilmiahnya tetap **tanggung jawab penuh penulis**.
 
